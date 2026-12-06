@@ -1,0 +1,55 @@
+// Musgo — a dark terminal colour scheme in mountain and forest tones
+// Explicit module list: with -c and no "modules", fastfetch only prints the logo
+{
+  "logo": {
+    "color": {
+      "1": "#849a6a",
+      "2": "#a07a5c"
+    }
+  },
+  "display": {
+    "color": {
+      "keys": "#98a785",
+      "title": "#b5a99f",
+      "separator": "#575447"
+    },
+    "percent": {
+      "color": {
+        "green": "#849a6a",
+        "yellow": "#b89a62",
+        "red": "#bb6c60"
+      }
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    "colors"
+  ]
+}

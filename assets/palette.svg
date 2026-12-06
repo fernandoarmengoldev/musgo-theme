@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430">
+<rect width="880" height="430" rx="16" fill="#1a1914"/>
+<text x="32" y="52" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="26" font-weight="700" fill="#d6d3c4">Musgo</text>
+<text x="128" y="52" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="14" fill="#575447">— calm mountain forest palette</text>
+<text x="32" y="90" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#8ea2a9">normal 0–7</text>
+<rect x="32.0" y="100" width="91.5" height="84" rx="10" fill="#2a2a22"/>
+<text x="42.0" y="122" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#ece9de">0</text>
+<text x="42.0" y="156" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="11" fill="#ece9de">soil</text>
+<text x="42.0" y="172" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#ece9de">#2a2a22</text>
+<rect x="135.5" y="100" width="91.5" height="84" rx="10" fill="#bb6c60"/>
+<text x="145.5" y="122" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">1</text>
+<text x="145.5" y="156" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="11" fill="#2a2a22">clay</text>
+<text x="145.5" y="172" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#bb6c60</text>
+<rect x="239.0" y="100" width="91.5" height="84" rx="10" fill="#849a6a"/>
+<text x="249.0" y="122" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">2</text>
+<text x="249.0" y="156" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="11" fill="#2a2a22">moss</text>
+<text x="249.0" y="172" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#849a6a</text>
+<rect x="342.5" y="100" width="91.5" height="84" rx="10" fill="#b89a62"/>
+<text x="352.5" y="122" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">3</text>
+<text x="352.5" y="156" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="11" fill="#2a2a22">ochre</text>
+<text x="352.5" y="172" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#b89a62</text>
+<rect x="446.0" y="100" width="91.5" height="84" rx="10" fill="#74909a"/>
+<text x="456.0" y="122" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">4</text>
+<text x="456.0" y="156" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="11" fill="#2a2a22">lake</text>
+<text x="456.0" y="172" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#74909a</text>
+<rect x="549.5" y="100" width="91.5" height="84" rx="10" fill="#a69485"/>
+<text x="559.5" y="122" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">5</text>
+<text x="559.5" y="156" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="11" fill="#2a2a22">bark</text>
+<text x="559.5" y="172" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#a69485</text>
+<rect x="653.0" y="100" width="91.5" height="84" rx="10" fill="#6a978a"/>
+<text x="663.0" y="122" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">6</text>
+<text x="663.0" y="156" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="11" fill="#2a2a22">pine</text>
+<text x="663.0" y="172" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#6a978a</text>
+<rect x="756.5" y="100" width="91.5" height="84" rx="10" fill="#c4c2b4"/>
+<text x="766.5" y="122" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">7</text>
+<text x="766.5" y="156" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="11" fill="#2a2a22">lichen</text>
+<text x="766.5" y="172" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#c4c2b4</text>
+<text x="32" y="206" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#8ea2a9">bright 8–15</text>
+<rect x="32.0" y="216" width="91.5" height="84" rx="10" fill="#575447"/>
+<text x="42.0" y="238" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#ece9de">8</text>
+<text x="42.0" y="288" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#ece9de">#575447</text>
+<rect x="135.5" y="216" width="91.5" height="84" rx="10" fill="#c28b82"/>
+<text x="145.5" y="238" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">9</text>
+<text x="145.5" y="288" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#c28b82</text>
+<rect x="239.0" y="216" width="91.5" height="84" rx="10" fill="#98a785"/>
+<text x="249.0" y="238" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">10</text>
+<text x="249.0" y="288" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#98a785</text>
+<rect x="342.5" y="216" width="91.5" height="84" rx="10" fill="#bfaa83"/>
+<text x="352.5" y="238" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">11</text>
+<text x="352.5" y="288" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#bfaa83</text>
+<rect x="446.0" y="216" width="91.5" height="84" rx="10" fill="#8ea2a9"/>
+<text x="456.0" y="238" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">12</text>
+<text x="456.0" y="288" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#8ea2a9</text>
+<rect x="549.5" y="216" width="91.5" height="84" rx="10" fill="#b5a99f"/>
+<text x="559.5" y="238" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">13</text>
+<text x="559.5" y="288" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#b5a99f</text>
+<rect x="653.0" y="216" width="91.5" height="84" rx="10" fill="#85a59c"/>
+<text x="663.0" y="238" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">14</text>
+<text x="663.0" y="288" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#85a59c</text>
+<rect x="756.5" y="216" width="91.5" height="84" rx="10" fill="#ece9de"/>
+<text x="766.5" y="238" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">15</text>
+<text x="766.5" y="288" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#ece9de</text>
+<text x="32" y="324" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#8ea2a9">special</text>
+<rect x="32.0" y="334" width="195.0" height="64" rx="10" fill="#1a1914" stroke="#2a2a22" stroke-width="2"/>
+<text x="44.0" y="360" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#ece9de">background</text>
+<text x="44.0" y="380" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#ece9de">#1a1914</text>
+<rect x="239.0" y="334" width="195.0" height="64" rx="10" fill="#d6d3c4" stroke="#2a2a22" stroke-width="0"/>
+<text x="251.0" y="360" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">foreground</text>
+<text x="251.0" y="380" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#d6d3c4</text>
+<rect x="446.0" y="334" width="195.0" height="64" rx="10" fill="#3d4632" stroke="#2a2a22" stroke-width="0"/>
+<text x="458.0" y="360" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#ece9de">selection</text>
+<text x="458.0" y="380" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#ece9de">#3d4632</text>
+<rect x="653.0" y="334" width="195.0" height="64" rx="10" fill="#98a785" stroke="#2a2a22" stroke-width="0"/>
+<text x="665.0" y="360" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2a2a22">cursor</text>
+<text x="665.0" y="380" font-family="ui-monospace,'JetBrains Mono','DejaVu Sans Mono',Menlo,monospace" font-size="12" fill="#2a2a22">#98a785</text>
+</svg>

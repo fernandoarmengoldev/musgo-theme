@@ -1,0 +1,32 @@
+# Musgo — a dark terminal colour scheme in mountain and forest tones
+[colors.primary]
+foreground = "#d6d3c4"
+background = "#1a1914"
+
+[colors.cursor]
+text = "#1a1914"
+cursor = "#98a785"
+
+[colors.selection]
+text = "#ece9de"
+background = "#3d4632"
+
+[colors.normal]
+black   = "#2a2a22"
+red     = "#bb6c60"
+green   = "#849a6a"
+yellow  = "#b89a62"
+blue    = "#74909a"
+magenta = "#a69485"
+cyan    = "#6a978a"
+white   = "#c4c2b4"
+
+[colors.bright]
+black   = "#575447"
+red     = "#c28b82"
+green   = "#98a785"
+yellow  = "#bfaa83"
+blue    = "#8ea2a9"
+magenta = "#b5a99f"
+cyan    = "#85a59c"
+white   = "#ece9de"
